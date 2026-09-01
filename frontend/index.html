@@ -3,17 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/style.css" />
     <title>Would you like to...</title>
   </head>
   <body>
+    <img
+      class="cat"
+      src="./assets/images/580b57fbd9996e24bc43bb9a.png"
+      alt=""
+    />
     <main>
-      <p>Pregunta seria</p>
+      <p class="text-paragraph-intro">Pregunta seria</p>
       <h1>¿Irías a una cita conmigo?</h1>
-      <form id="form-page1" action="#" method="post">
-        <button type="submit" id="btn-si">Sí</button>
-        <button type="button" id="btn-no">No</button>
-      </form>
+      <div class="buttons-block">
+        <button class="button-form" type="button" id="btn-no">No</button>
+          <a class="button-form" href="./pages/page2.html" id="btn-si">Sí</a>
+      </div>
+      <p class="text-paragraph-outro">Es sí o sí, te reto a darle a no xd</p>
       <div class="error">
         <p class="error-message"></p>
       </div>

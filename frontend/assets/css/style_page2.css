@@ -1,0 +1,7 @@
+@import url(./style.css);
+
+.button-form{
+    width: 80%;
+    background-color:var(--color-bg) ;
+    color: white;
+}
